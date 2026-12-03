@@ -110,7 +110,7 @@ function Shelf({ title, tail, children }: { title: string; tail: string; childre
 
 export default function Store() {
   return (
-    <div className="store page-enter">
+    <div className="store">
       <header className="store__head">
         <Reveal as="h1" className="store__title" variant="left">
           Store

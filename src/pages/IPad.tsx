@@ -6,7 +6,7 @@ const I = (f: string) => asset('apple.com-ipad', `assets/${f}`)
 
 export default function IPad() {
   return (
-    <div className="pp page-enter">
+    <div className="pp">
       <ProductHeader
         title="iPad"
         promo={

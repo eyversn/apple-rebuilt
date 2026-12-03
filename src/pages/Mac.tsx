@@ -77,7 +77,7 @@ export default function Mac() {
   const tabIndex = TABS.findIndex((t) => t.id === tab)
 
   return (
-    <div className="pp page-enter">
+    <div className="pp">
       <header className="pp-head">
         <Reveal as="h1" className="pp-title" variant="left">
           Mac

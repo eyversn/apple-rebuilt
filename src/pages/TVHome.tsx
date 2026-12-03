@@ -40,7 +40,7 @@ export default function TVHome() {
   }, [playing])
 
   return (
-    <div className="pp tvh page-enter">
+    <div className="pp tvh">
       <ChapterNav
         items={[
           { label: 'Apple TV 4K', icon: T('apple_tv4k_fill_light__b2wtl9srjwb6_large.svg') },

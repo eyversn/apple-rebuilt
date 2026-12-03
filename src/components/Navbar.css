@@ -112,7 +112,7 @@
 .flyout {
   display: grid;
   grid-template-rows: 0fr;
-  transition: grid-template-rows 0.42s var(--ease-out);
+  transition: grid-template-rows 0.32s var(--ease);
   background: rgb(250, 250, 252);
 }
 .gnav--open .flyout {
@@ -150,11 +150,12 @@
 }
 .flyout li {
   opacity: 0;
-  transform: translateY(-6px);
+  transform: translateY(-4px);
 }
+/* apple.com: 0.32s, 80ms + 20ms por enlace; el 2.º grupo +80ms y cada siguiente +40ms */
 .gnav--open .flyout li {
-  animation: fly-item 0.45s var(--ease-out) forwards;
-  animation-delay: calc(60ms + var(--gi, 0) * 50ms + var(--li, 0) * 22ms);
+  animation: fly-item 0.32s var(--ease) forwards;
+  animation-delay: calc(80ms + var(--li, 0) * 20ms + min(var(--gi, 0), 1) * 40ms + var(--gi, 0) * 40ms);
 }
 @keyframes fly-item {
   to {
@@ -254,7 +255,7 @@
 .gnav-curtain.is-on {
   opacity: 1;
   visibility: visible;
-  transition: opacity 0.32s var(--ease), visibility 0s;
+  transition: opacity 0.32s var(--ease) 80ms, visibility 0s;
 }
 
 /* ---------- Menú móvil ---------- */

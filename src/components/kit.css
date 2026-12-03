@@ -161,10 +161,6 @@
   max-height: 420px;
   object-fit: contain;
   object-position: bottom;
-  transition: transform 1.2s var(--ease-out);
-}
-.tile:hover .tile__media img {
-  transform: scale(1.035);
 }
 
 /* ================= Barra de capítulos ================= */

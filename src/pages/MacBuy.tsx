@@ -126,7 +126,7 @@ export default function MacBuy() {
   }, [])
 
   return (
-    <div className="buy page-enter">
+    <div className="buy">
       <div className={`buybar ${stuck ? 'is-on' : ''}`} aria-hidden={!stuck}>
         <div className="buybar__top">
           <span>MacBook Neo</span>

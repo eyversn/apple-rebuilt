@@ -41,7 +41,7 @@ export default function Support() {
   const hits = query ? TOPICS.filter((t) => t.toLowerCase().includes(query)) : []
 
   return (
-    <div className="sup page-enter">
+    <div className="sup">
       <section className="sup-hero">
         <Reveal variant="scale">
           <img className="sup-hero__logo" src={S('support-home-apple-logo-circle-blue.png')} alt="" />

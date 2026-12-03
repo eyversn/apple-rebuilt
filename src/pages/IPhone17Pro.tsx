@@ -171,7 +171,7 @@ export default function IPhone17Pro() {
   const up = UPGRADE[model]
 
   return (
-    <div className="i17 page-enter">
+    <div className="i17">
       <div className="i17-promo">Get up to $195–$685 in credit toward iPhone 17 Pro when you trade in iPhone 13 or higher.¹</div>
 
       {/* Héroe */}

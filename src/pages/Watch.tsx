@@ -7,7 +7,7 @@ const W = (f: string) => asset('apple.com-watch', `assets/${f}`)
 
 export default function Watch() {
   return (
-    <div className="pp page-enter">
+    <div className="pp">
       <ProductHeader
         title="Apple Watch"
         navFirst

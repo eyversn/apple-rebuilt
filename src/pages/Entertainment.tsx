@@ -96,7 +96,7 @@ function Thumb({ src, title, sub, square = false }: { src: string; title: string
 
 export default function Entertainment() {
   return (
-    <div className="ent-page page-enter">
+    <div className="ent-page">
       <div className="ent-top on-dark">
         <ChapterNav
           dark

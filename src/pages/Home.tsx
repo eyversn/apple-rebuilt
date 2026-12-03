@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import VideoModal from '../components/VideoModal'
 import { Carousel, CtaButton, CtaRow, Footnotes, Hero, ServiceMark, Tile } from '../components/kit'
-import { Reveal } from '../lib/motion'
 import './Home.css'
 import { asset } from '../lib/asset'
 
@@ -41,7 +40,7 @@ export default function Home() {
   const [film, setFilm] = useState(false)
 
   return (
-    <div className="home page-enter">
+    <div className="home">
       <VideoModal isOpen={film} onClose={() => setFilm(false)} videoSrc={`${import.meta.env.BASE_URL}videos/macbook-neo.mp4`} poster={A('hero_macbook_neo_startframe__c3wbosdplsya_large.jpg')} />
 
       <Hero
@@ -133,12 +132,10 @@ export default function Home() {
       </div>
 
       <section className="ent">
-        <Reveal as="h2" className="ent__title t-headline">
-          Endless entertainment.
-        </Reveal>
+        <h2 className="ent__title t-headline">Endless entertainment.</h2>
 
-        <Reveal variant="fade">
-          <Carousel center autoplay={5000} dots label="Apple TV">
+        {/* apple.com: una diapositiva cada 4,16 s */}
+          <Carousel center autoplay={4160} dots label="Apple TV">
             {SHOWS.map((s) => (
               <figure className="show" key={s.alt}>
                 <picture>
@@ -154,9 +151,7 @@ export default function Home() {
               </figure>
             ))}
           </Carousel>
-        </Reveal>
 
-        <Reveal variant="up" delay={100}>
           <Carousel label="Apple Music, Arcade y Fitness+" dots>
             {PROMOS.map((p) => (
               <article className={`promo ${p.art ? 'promo--art' : ''}`} key={p.title} style={p.bg ? { background: p.bg } : undefined}>
@@ -176,7 +171,6 @@ export default function Home() {
               </article>
             ))}
           </Carousel>
-        </Reveal>
       </section>
 
       <Footnotes

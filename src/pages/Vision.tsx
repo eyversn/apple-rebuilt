@@ -92,7 +92,7 @@ export default function Vision() {
   const [eyes, setEyes] = useState(true)
 
   return (
-    <div className="vision page-enter">
+    <div className="vision">
       <div className="vnav">
         <span className="vnav__title">Apple Vision Pro</span>
         <nav>

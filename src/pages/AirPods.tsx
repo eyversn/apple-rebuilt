@@ -78,7 +78,7 @@ export default function AirPods() {
   }, [maxPlay])
 
   return (
-    <div className="pp airpods page-enter">
+    <div className="pp airpods">
       <ChapterNav
         items={[
           { label: 'AirPods', icon: P('airpods_4__fqax1brwh46e_large.svg') },

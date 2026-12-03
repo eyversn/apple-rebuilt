@@ -8,7 +8,7 @@ const P = (f: string) => asset('apple.com-iphone', `assets-main/${f}`)
 
 export default function IPhone() {
   return (
-    <div className="pp page-enter">
+    <div className="pp">
       <ProductHeader
         title="iPhone"
         promo={

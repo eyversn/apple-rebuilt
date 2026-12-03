@@ -6,10 +6,10 @@ type RevealProps = {
   children?: ReactNode
   className?: string
   style?: CSSProperties
-  /** up (por defecto), fade, scale, blur, left, right */
+  /** fade: solo opacidad; el resto, el build-in de apple.com (sube 30px) */
   variant?: 'up' | 'fade' | 'scale' | 'blur' | 'left' | 'right'
   delay?: number
-  /** Escalona los hijos directos que tengan la clase .stagger-item */
+  /** Los hijos .stagger-item salen cada 80ms, como en apple.com; el valor ya no cambia el ritmo */
   stagger?: number
   [key: string]: unknown
 }

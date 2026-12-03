@@ -153,7 +153,7 @@ export default function Accessories() {
   const visible = more ? browse : browse.slice(0, 5)
 
   return (
-    <div className="acc-page page-enter">
+    <div className="acc-page">
       <div className="acc-sub">
         <span>Accessories</span>
         <button>Browse all ⌄</button>

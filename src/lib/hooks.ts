@@ -4,7 +4,7 @@ import { useEffect, useLayoutEffect, useState, type RefObject } from 'react'
 export const prefersReducedMotion = () => typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 /** Se activa una sola vez cuando el elemento entra en pantalla. */
-export function useInView<T extends Element>(ref: RefObject<T | null>, margin = '0px 0px -12% 0px') {
+export function useInView<T extends Element>(ref: RefObject<T | null>, margin = '0px') {
   // Con movimiento reducido (o sin IntersectionObserver) se muestra desde el principio.
   const [visible, setVisible] = useState(() => prefersReducedMotion() || typeof IntersectionObserver === 'undefined')
   useEffect(() => {
