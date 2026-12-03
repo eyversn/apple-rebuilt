@@ -1,0 +1,396 @@
+.airpods {
+  background: var(--bg-gray);
+}
+.airpods .chapternav {
+  background: var(--bg-gray);
+}
+.ap-promo {
+  background: #fff;
+}
+.ap-center {
+  text-align: center;
+}
+
+/* Tarjetas grandes */
+.ap-card {
+  position: relative;
+  overflow: hidden;
+  margin: 20px 20px 0;
+  border-radius: 28px;
+  background: #fff;
+  min-height: min(56vw, 920px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.ap-card__foot {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  padding: 0 4% 4%;
+}
+.ap-card__title {
+  font-size: clamp(48px, 6vw, 96px);
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.ap-card__sub {
+  font-size: clamp(17px, 1.6vw, 28px);
+  font-weight: 600;
+  margin-top: 10px;
+}
+.ap-card__price {
+  font-size: clamp(14px, 1.2vw, 21px);
+  margin-top: 8px;
+}
+.ap-card__price span {
+  margin-left: 22px;
+}
+.ap-card .cta-row {
+  margin: 0;
+}
+.ap-pause {
+  position: absolute;
+  z-index: 3;
+  top: 22px;
+  right: 22px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(210, 210, 215, 0.64);
+  display: grid;
+  place-items: center;
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s var(--ease-out);
+}
+.ap-pause:hover {
+  transform: scale(1.08);
+}
+.ap-pause svg {
+  width: 14px;
+  height: 14px;
+  fill: rgba(0, 0, 0, 0.6);
+}
+
+/* Pro: fundido entre el fotograma inicial y final ligado al scroll */
+.ap-pro__frames {
+  position: absolute;
+  inset: 0 0 18% 0;
+  display: grid;
+  place-items: center;
+}
+.ap-pro__frames img {
+  grid-area: 1 / 1;
+  width: min(84%, 1400px);
+  object-fit: contain;
+  transform: scale(calc(1.12 - var(--p) * 0.2));
+  will-change: transform, opacity;
+}
+.ap-pro__end {
+  opacity: clamp(0, calc((var(--p) - 0.35) * 4), 1);
+}
+
+/* AirPods 4: dos fotos que se cruzan con zoom lento */
+.ap-four {
+  background: #0c1a3a;
+  color: #fff;
+}
+.ap-four__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ap-four__bg--b {
+  opacity: 0;
+}
+.ap-four.is-playing .ap-four__bg {
+  animation: ap-kenburns 16s var(--ease) infinite alternate;
+}
+.ap-four.is-playing .ap-four__bg--b {
+  animation: ap-kenburns 16s var(--ease) infinite alternate, ap-cross 16s var(--ease) infinite alternate;
+}
+@keyframes ap-kenburns {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08) translateX(-1.5%);
+  }
+}
+@keyframes ap-cross {
+  0%,
+  40% {
+    opacity: 0;
+  }
+  60%,
+  100% {
+    opacity: 1;
+  }
+}
+.ap-four::after {
+  content: '';
+  position: absolute;
+  inset: 40% 0 0 0;
+  background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.55));
+  pointer-events: none;
+}
+.ap-four .btn--primary {
+  background: #fff;
+  color: #1d1d1f;
+}
+.ap-four .btn--secondary {
+  color: #fff;
+  border-color: #fff;
+}
+.ap-four .btn--secondary:hover {
+  background: #fff;
+  color: #1d1d1f;
+}
+
+/* Max: logo gigante detrás y colores */
+.ap-max__stage {
+  position: absolute;
+  inset: 0 0 16% 0;
+  display: grid;
+  place-items: center;
+}
+.ap-max__logo {
+  grid-area: 1 / 1;
+  width: min(76%, 1300px);
+  mix-blend-mode: multiply;
+}
+.ap-max__phones {
+  grid-area: 1 / 1;
+  display: grid;
+  height: 92%;
+  place-items: center;
+}
+.ap-max__phones img {
+  grid-area: 1 / 1;
+  height: 100%;
+  max-height: 760px;
+  width: auto;
+  opacity: 0;
+  transform: translateY(14px) scale(0.97);
+  transition: opacity 0.9s var(--ease), transform 1.2s var(--ease-out);
+}
+.ap-max__phones img.is-on {
+  opacity: 1;
+  transform: none;
+}
+.ap-max__dots {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  bottom: 6%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 12px;
+}
+.ap-max__dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15), 0 0 0 2px #fff, 0 0 0 3px transparent;
+  transition: box-shadow 0.3s var(--ease), transform 0.3s var(--ease-out);
+}
+.ap-max__dot.is-on {
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15), 0 0 0 2px #fff, 0 0 0 3.5px #1d1d1f;
+  transform: scale(1.1);
+}
+.ap-max__dot--stardust { background: #e6dccb; }
+.ap-max__dot--black { background: #2c2f36; }
+.ap-max__dot--blue { background: #8aa5c2; }
+.ap-max__dot--purple { background: #b2a6c9; }
+.ap-max__dot--orange { background: #f0a37f; }
+
+/* Comparador */
+.ap-compare {
+  padding: 100px 22px 60px;
+}
+.ap-table {
+  max-width: 860px;
+  margin: 60px auto 30px;
+}
+.ap-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  text-align: center;
+  padding: 26px 0;
+}
+.ap-row--head {
+  border-bottom: 0;
+}
+.ap-row--head .ap-cell {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 26px;
+}
+.ap-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+  line-height: 1.33;
+}
+.ap-row--head img {
+  height: 150px;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 20px;
+  transition: transform 0.6s var(--ease-out);
+}
+.ap-row--head .ap-cell:hover img {
+  transform: translateY(-6px);
+}
+.ap-cell h3 {
+  font-size: 21px;
+  font-weight: 600;
+}
+.ap-tag {
+  font-weight: 600;
+  min-height: 16px;
+}
+.ap-desc {
+  margin-top: 6px;
+  min-height: 48px;
+  max-width: 180px;
+}
+.ap-price {
+  font-size: 17px;
+  margin: 18px 0 12px;
+}
+.ap-cell .btn {
+  margin-bottom: 10px;
+}
+.ap-cell .tlink {
+  font-size: 14px;
+}
+.ap-icon {
+  height: 32px;
+  width: auto;
+  margin-bottom: 10px;
+}
+.ap-cell > p {
+  max-width: 180px;
+}
+.ap-none {
+  font-size: 17px;
+  color: var(--ink);
+  margin-top: 16px;
+}
+.ap-hrs {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Conoce */
+.ap-know {
+  background: #fff;
+}
+.ap-know .pp-h2 {
+  padding: 0 22px;
+}
+.ap-mcard.mcard--light {
+  background: var(--bg-gray);
+}
+
+/* Apple Music */
+.ap-music {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 100px 22px;
+}
+.ap-music__logo {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.ap-music h2 {
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.1;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.ap-music__stack {
+  position: relative;
+  width: 290px;
+  aspect-ratio: 286 / 321;
+  margin: 0 auto;
+}
+.ap-music__back {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+}
+.ap-music__front {
+  position: absolute;
+  left: 3%;
+  right: 3%;
+  bottom: 0;
+  width: 94%;
+  border-radius: 8px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+  transition: transform 0.8s var(--ease-out);
+}
+.ap-music__stack:hover .ap-music__front {
+  transform: translateY(-10px) rotate(-1.5deg);
+}
+
+/* Servicios */
+.ap-services {
+  border-top: 1px solid var(--line);
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 50px 22px 30px;
+}
+.ap-services__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  text-align: center;
+}
+.ap-service img {
+  height: 32px;
+  margin: 0 auto 12px;
+}
+.ap-service h3 {
+  font-size: 17px;
+  font-weight: 600;
+}
+.ap-service p {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+@media (max-width: 834px) {
+  .ap-card {
+    min-height: 120vw;
+    margin: 12px 12px 0;
+  }
+  .ap-card__foot {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .ap-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ap-music,
+  .ap-services__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

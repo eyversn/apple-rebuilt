@@ -1,0 +1,38 @@
+.lineup--iphone .fcard__img {
+  aspect-ratio: 372 / 395;
+}
+
+/* "Take a closer look": banner que se acerca al hacer scroll */
+.tour-sec {
+  background: var(--bg-gray);
+  padding-top: 40px;
+}
+.tour {
+  position: relative;
+  margin: 0 var(--gut);
+  border-radius: 28px;
+  overflow: hidden;
+  aspect-ratio: 1260 / 480;
+  min-height: 300px;
+}
+.tour img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(calc(1.12 - var(--p) * 0.12));
+}
+.tour__copy {
+  position: absolute;
+  left: 8%;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+.tour__copy h3 {
+  font-size: clamp(21px, 2.2vw, 32px);
+  line-height: 1.15;
+  font-weight: 600;
+}

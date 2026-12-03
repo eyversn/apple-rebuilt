@@ -1,0 +1,304 @@
+.ent-page {
+  background: #fff;
+  --gut: max(22px, calc((100vw - 1440px) / 2 + 22px));
+}
+
+/* Cabecera oscura */
+.ent-top {
+  background: #000;
+  color: #f5f5f7;
+}
+.ent-intro {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 80px 22px 70px;
+  text-align: center;
+}
+.ent-intro h1 {
+  font-size: clamp(44px, 6.4vw, 96px);
+  line-height: 1.04;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+.ent-intro p {
+  max-width: 760px;
+  margin: 30px auto 0;
+  font-size: clamp(17px, 1.6vw, 21px);
+  line-height: 1.38;
+  font-weight: 600;
+}
+.ent-intro .ent-intro__link {
+  margin-top: 22px;
+  font-size: 21px;
+}
+.ent-one {
+  background: #1d1d1f;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 26px max(22px, calc((100vw - 980px) / 2));
+}
+.ent-one__logo {
+  height: 34px;
+  width: auto;
+  filter: invert(1);
+}
+.ent-one p {
+  font-size: 17px;
+  font-weight: 600;
+  flex: 1;
+  text-align: center;
+}
+.ent-one .btn--secondary,
+.svc .btn--secondary {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.8);
+}
+.ent-one .btn--secondary:hover,
+.svc .btn--secondary:hover {
+  background: #fff;
+  color: #1d1d1f;
+}
+
+/* Bloque de servicio */
+.svc {
+  padding-bottom: 60px;
+}
+.svc__hero {
+  position: relative;
+  overflow: hidden;
+  min-height: min(48vw, 780px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 0 max(22px, calc((100vw - 980px) / 2)) 50px;
+  background: #000;
+  color: #fff;
+}
+.svc__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(calc(1.08 - var(--p) * 0.08));
+}
+.svc__hero.is-playing .svc__bg {
+  animation: svc-drift 18s var(--ease) infinite alternate;
+}
+@keyframes svc-drift {
+  to {
+    object-position: 60% 40%;
+    filter: saturate(1.15);
+  }
+}
+.svc__hero::after {
+  content: '';
+  position: absolute;
+  inset: 45% 0 0 0;
+  background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.55));
+}
+.svc__copy,
+.svc__ctas {
+  position: relative;
+  z-index: 1;
+}
+.svc__brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.svc__brand img {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+}
+.svc__bundle {
+  font-size: 10px;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 999px;
+  padding: 2px 9px;
+  margin-left: 6px;
+}
+.svc__copy h2 {
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.1;
+  font-weight: 700;
+  max-width: 560px;
+}
+.svc__eyebrow {
+  margin-top: 16px;
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+.svc .btn--primary {
+  background: #fff;
+  color: #1d1d1f;
+}
+.svc .btn--primary:hover {
+  background: #e8e8ed;
+}
+.svc__pause {
+  position: absolute;
+  right: 3%;
+  bottom: 50px;
+  z-index: 2;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  display: grid;
+  place-items: center;
+}
+.svc__pause svg {
+  width: 14px;
+  height: 14px;
+  fill: #fff;
+}
+.svc .svc__ctas {
+  margin-right: 60px;
+}
+
+/* Miniaturas bajo cada servicio */
+.svc .carousel,
+.shelf-svc .carousel {
+  --gutter: 0px;
+  margin-top: 10px;
+}
+.svc .carousel__track,
+.shelf-svc .carousel__track {
+  gap: 10px;
+  padding-left: 0;
+}
+.thumb {
+  width: clamp(240px, 28vw, 556px);
+}
+.thumb--square {
+  width: clamp(150px, 16.5vw, 320px);
+}
+.thumb__img {
+  overflow: hidden;
+  border-radius: 8px;
+}
+.thumb img {
+  width: 100%;
+  aspect-ratio: 838 / 472;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease-out);
+}
+.thumb--square img {
+  aspect-ratio: 1;
+}
+.thumb:hover img {
+  transform: scale(1.05);
+}
+.thumb figcaption {
+  display: flex;
+  flex-direction: column;
+  padding-top: 10px;
+  font-size: 12px;
+}
+.thumb figcaption small {
+  color: var(--ink-3);
+  font-size: 12px;
+}
+
+/* Estantes de News+, Podcasts y Books */
+.shelf-svc {
+  padding: 50px 0 20px;
+}
+.shelf-svc__head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 max(22px, calc((100vw - 980px) / 2));
+  margin-bottom: 18px;
+}
+.shelf-svc__head img {
+  width: 54px;
+  height: 54px;
+}
+.shelf-svc__head div {
+  flex: 1;
+}
+.shelf-svc__head h2 {
+  font-size: 28px;
+  font-weight: 700;
+}
+.shelf-svc__head p {
+  color: var(--ink-2);
+}
+.cover {
+  height: 220px;
+  width: auto;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  transition: transform 0.6s var(--ease-out);
+}
+.cover:hover {
+  transform: translateY(-6px) rotate(-1deg);
+}
+.cover--mag,
+.cover--book {
+  height: 300px;
+}
+
+/* Apple One */
+.one {
+  background: #f9f9f9;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  padding: 80px max(22px, calc((100vw - 980px) / 2));
+  margin-top: 60px;
+}
+.one__logo {
+  height: 52px;
+  width: auto;
+}
+.one h2 {
+  font-size: clamp(24px, 2.4vw, 32px);
+  line-height: 1.14;
+  font-weight: 700;
+  margin: 14px 0 6px;
+  max-width: 420px;
+}
+.one .cta-row {
+  justify-content: flex-start;
+}
+.one__logos img {
+  width: min(250px, 100%);
+}
+.one__logos.reveal:not(.is-visible) img {
+  clip-path: inset(0 0 100% 0);
+}
+.one__logos img {
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 1.4s var(--ease-out) 0.2s;
+}
+
+@media (max-width: 834px) {
+  .svc__hero {
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 110vw;
+  }
+  .svc .svc__ctas {
+    margin-right: 0;
+  }
+  .ent-one {
+    flex-direction: column;
+  }
+  .one {
+    grid-template-columns: 1fr;
+  }
+}

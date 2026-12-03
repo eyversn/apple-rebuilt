@@ -1,0 +1,128 @@
+.gfoot {
+  background: var(--bg-gray);
+  color: var(--ink-2);
+  font-size: 12px;
+  line-height: 1.33;
+  letter-spacing: -0.01em;
+}
+.gfoot__inner {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: 0 22px 21px;
+}
+.gfoot__edu {
+  padding: 17px 0 11px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-3);
+}
+.gfoot__cols {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0 20px;
+  padding-top: 20px;
+}
+.gfoot__sec {
+  margin-bottom: 24px;
+}
+.gfoot__sec h3 {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+.gfoot__sec h3 button {
+  font-weight: 600;
+  cursor: default;
+  text-align: left;
+}
+.gfoot__sec ul {
+  list-style: none;
+}
+.gfoot__sec li {
+  margin-bottom: 8px;
+}
+.gfoot a {
+  color: #424245;
+}
+.gfoot a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+.gfoot__shop {
+  padding: 14px 0 15px;
+  border-bottom: 1px solid var(--line);
+}
+.gfoot__shop a {
+  color: var(--link);
+  text-decoration: underline;
+}
+.gfoot__legal {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 30px;
+  padding-top: 8px;
+}
+.gfoot__legal ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+}
+.gfoot__legal li + li::before {
+  content: '|';
+  margin: 0 8px;
+  color: var(--line);
+}
+.gfoot__locale {
+  margin-left: auto;
+}
+
+@media (max-width: 833px) {
+  .gfoot__cols {
+    grid-template-columns: 1fr;
+    padding-top: 6px;
+  }
+  .gfoot__sec {
+    margin: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .gfoot__sec h3 {
+    margin: 0;
+  }
+  .gfoot__sec h3 button {
+    width: 100%;
+    padding: 11px 0;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 400;
+    color: #424245;
+  }
+  .gfoot__sec h3 button::after {
+    content: '';
+    width: 7px;
+    height: 7px;
+    border-right: 1px solid currentColor;
+    border-bottom: 1px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform 0.3s var(--ease);
+  }
+  .gfoot__sec.is-open h3 button::after {
+    transform: rotate(-135deg);
+  }
+  .gfoot__sec ul {
+    display: block;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s var(--ease-out);
+  }
+  .gfoot__sec.is-open ul {
+    max-height: 600px;
+  }
+  .gfoot__sec li {
+    padding: 4px 0 4px 14px;
+  }
+  .gfoot__locale {
+    margin-left: 0;
+  }
+}

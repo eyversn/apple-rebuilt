@@ -1,0 +1,236 @@
+.home {
+  background: #fff;
+}
+
+/* Héroes a todo el ancho, separados por una línea blanca */
+.home-hero {
+  margin-bottom: 12px;
+  min-height: 0;
+  padding-top: 48px;
+}
+.home-hero .hero__media {
+  margin-top: 26px;
+}
+.home-hero .hero__media img {
+  width: 100%;
+  max-height: none;
+  height: clamp(260px, 23vw, 620px);
+  object-fit: cover;
+  object-position: center bottom;
+}
+.home-hero.hero--fx-zoom .hero__media {
+  overflow: hidden;
+}
+
+/* MacBook Neo con botón "Watch the film" sobre la pantalla */
+.home-hero__neo {
+  position: relative;
+  width: 100%;
+}
+.film-btn {
+  position: absolute;
+  left: 50%;
+  /* La imagen siempre se ajusta por alto, así que la pantalla del portátil cae al 61 % */
+  top: 61%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px 9px 15px;
+  border-radius: 999px;
+  font-size: clamp(12px, 1vw, 17px);
+  color: #1d1d1f;
+  background: rgba(255, 255, 255, 0.62);
+  backdrop-filter: blur(14px) saturate(160%);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+  transition: transform 0.35s var(--ease-out), background 0.3s var(--ease);
+}
+.film-btn:hover {
+  transform: translate(-50%, -50%) scale(1.06);
+  background: rgba(255, 255, 255, 0.82);
+}
+.film-btn svg {
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+}
+
+/* Mosaicos */
+.home .tile-grid {
+  padding: 0 12px;
+}
+.home .tile {
+  min-height: clamp(500px, 36vw, 690px);
+}
+.home .tile__media img {
+  max-height: none;
+}
+/* Funde el borde superior de la foto con el degradado del mosaico */
+.tile--blend .tile__media img {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 22%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 22%);
+}
+.tile--logo .tile__logo {
+  height: clamp(28px, 2.2vw, 40px);
+  margin-bottom: 2px;
+}
+.tile--small-head .tile__title {
+  font-size: clamp(26px, 2.4vw, 40px);
+}
+
+/* Entretenimiento */
+.ent {
+  background: var(--bg-gray);
+  margin-top: 12px;
+  padding: 64px 0 24px;
+}
+.ent__title {
+  text-align: center;
+  margin-bottom: 36px;
+}
+.show {
+  position: relative;
+  width: 82vw;
+  max-width: 1600px;
+  aspect-ratio: 2500 / 1336;
+  overflow: hidden;
+  background: #000;
+}
+.show picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.show img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.06);
+  transition: transform 6s linear;
+}
+.carousel__item.is-active .show img {
+  transform: scale(1);
+}
+.show__cap {
+  position: absolute;
+  left: 5%;
+  bottom: 7%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #fff;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.6s var(--ease) 0.25s, transform 0.7s var(--ease-out) 0.25s;
+}
+.carousel__item.is-active .show__cap {
+  opacity: 1;
+  transform: none;
+}
+.show__cap .btn {
+  background: #fff;
+  color: #1d1d1f;
+  font-size: clamp(12px, 1vw, 17px);
+}
+.show__cap .btn:hover {
+  background: #e8e8ed;
+}
+.show__cap p {
+  font-size: clamp(13px, 1.1vw, 19px);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.4);
+}
+
+.ent .carousel + .carousel,
+.ent .reveal + .reveal {
+  margin-top: 4px;
+}
+.promo {
+  position: relative;
+  width: clamp(290px, 31vw, 600px);
+  aspect-ratio: 834 / 468;
+  overflow: hidden;
+  color: #fff;
+  background: #222;
+}
+.promo__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s var(--ease-out);
+}
+.promo:hover .promo__bg,
+.promo:hover .promo__art {
+  transform: scale(1.04);
+}
+.promo--art .promo__art {
+  position: absolute;
+  left: 6%;
+  top: 12%;
+  height: 76%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: transform 1.2s var(--ease-out);
+}
+.promo__mid {
+  position: absolute;
+  left: calc(6% + 76% * 468 / 834 + 5%);
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: clamp(12px, 0.9vw, 15px);
+  font-weight: 600;
+}
+.promo .service-mark {
+  position: absolute;
+  right: 4%;
+  top: 7%;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.3);
+}
+.promo__foot {
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  bottom: 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.promo__foot p {
+  font-size: clamp(12px, 0.9vw, 15px);
+  font-weight: 600;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
+}
+.promo__cta {
+  margin: 0 0 0 auto;
+}
+.promo__cta .btn {
+  background: #fff;
+  color: #1d1d1f;
+  border-color: #fff;
+}
+.promo__cta .btn:hover {
+  background: #e8e8ed;
+  color: #1d1d1f;
+}
+.ent .carousel:not(.carousel--center) .carousel__track {
+  gap: 12px;
+}
+
+@media (max-width: 734px) {
+  .home-hero .hero__media img {
+    height: 300px;
+  }
+  .show {
+    width: 78vw;
+    aspect-ratio: 548 / 992;
+  }
+  .show__cap {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
