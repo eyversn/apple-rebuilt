@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="README.md">English</a> · <a href="README-ES.md">Español</a> · <a href="README-fr.md">Français</a> · 中文</sub>
+  <sub><a href="README.md">English</a> · <a href="README-ES.md">Español</a> · <a href="README-FR.md">Français</a> · 中文</sub>
 </p>
 
 <p align="center">
