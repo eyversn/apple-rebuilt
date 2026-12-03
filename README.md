@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://eyversgo.github.io/apple-rebuilt/"><b>Live demo</b></a> ·
+  <a href="https://eyversn.github.io/apple-rebuilt/"><b>Live demo</b></a> ·
   <a href="#pages">Pages</a> ·
   <a href="#tech-stack">Tech stack</a> ·
   <a href="#run-it-locally">Run it locally</a>
@@ -71,7 +71,7 @@ On Windows, double-click **`start.bat`**. It installs the dependencies on the fi
 On any system:
 
 ```sh
-git clone https://github.com/eyversgo/apple-rebuilt.git
+git clone https://github.com/eyversn/apple-rebuilt.git
 cd apple-rebuilt
 npm install
 npm run dev
@@ -91,5 +91,5 @@ Every push to `main` builds the site and publishes it to GitHub Pages through `.
 <sub>
 This is an independent educational project. It is not affiliated with, endorsed by or sponsored by Apple Inc. Apple, the Apple logo, Mac, MacBook, iPad, iPhone, Apple Watch, Apple Vision Pro, AirPods, Apple TV and App Store are trademarks of Apple Inc., registered in the U.S. and other countries. Product images, videos and copy belong to their respective owners.
 <br><br>
-Copyright © 2026 eyversgo. The code is released under the <a href="LICENSE">MIT License</a>.
+Copyright © 2026 eyversn. The code is released under the <a href="LICENSE">MIT License</a>.
 </sub>

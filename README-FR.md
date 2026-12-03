@@ -78,7 +78,7 @@ Une copie statique de l’App Store sur le web se trouve dans `/app-store/`, acc
 ## Prise en main
 
 ```sh
-git clone https://github.com/eyversgo/apple-rebuilt.git
+git clone https://github.com/eyversn/apple-rebuilt.git
 cd apple-rebuilt
 npm install
 npm run dev
@@ -98,5 +98,5 @@ Sous Windows, il suffit d’ouvrir **`start.bat`**. Il installe le nécessaire e
 <sub>
 Ceci est un projet éducatif indépendant. Il n’est ni affilié à Apple Inc., ni approuvé ou sponsorisé par elle. Apple, le logo Apple, Mac, MacBook, iPad, iPhone, Apple Watch, Apple Vision Pro, AirPods, Apple TV et App Store sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays. Les images, vidéos et textes des produits appartiennent à leurs propriétaires respectifs.
 <br><br>
-Copyright © 2026 eyversgo. Code publié sous <a href="LICENSE">licence MIT</a>.
+Copyright © 2026 eyversn. Code publié sous <a href="LICENSE">licence MIT</a>.
 </sub>

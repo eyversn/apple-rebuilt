@@ -78,7 +78,7 @@ App Store 网页版的静态副本位于 `/app-store/`，可从 Entertainment �
 ## 开始使用
 
 ```sh
-git clone https://github.com/eyversgo/apple-rebuilt.git
+git clone https://github.com/eyversn/apple-rebuilt.git
 cd apple-rebuilt
 npm install
 npm run dev
@@ -98,5 +98,5 @@ npm run dev
 <sub>
 本项目为独立的学习项目，与 Apple Inc. 无任何关联，亦未获其认可或赞助。Apple、Apple 标志、Mac、MacBook、iPad、iPhone、Apple Watch、Apple Vision Pro、AirPods、Apple TV 和 App Store 是 Apple Inc. 在美国及其他国家和地区注册的商标。所有产品图片、视频与文案均归其各自所有者所有。
 <br><br>
-Copyright © 2026 eyversgo。代码以 <a href="LICENSE">MIT 许可证</a> 发布。
+Copyright © 2026 eyversn。代码以 <a href="LICENSE">MIT 许可证</a> 发布。
 </sub>

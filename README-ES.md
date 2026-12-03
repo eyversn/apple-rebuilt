@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://eyversgo.github.io/apple-rebuilt/"><b>Demo en vivo</b></a> ·
+  <a href="https://eyversn.github.io/apple-rebuilt/"><b>Demo en vivo</b></a> ·
   <a href="#páginas">Páginas</a> ·
   <a href="#tecnologías">Tecnologías</a> ·
   <a href="#ejecutarlo-en-local">Ejecutarlo en local</a>
@@ -71,7 +71,7 @@ En Windows, haz doble clic en **`start.bat`**. La primera vez instala las depend
 En cualquier sistema:
 
 ```sh
-git clone https://github.com/eyversgo/apple-rebuilt.git
+git clone https://github.com/eyversn/apple-rebuilt.git
 cd apple-rebuilt
 npm install
 npm run dev
@@ -91,5 +91,5 @@ Cada push a `main` compila el sitio y lo publica en GitHub Pages con `.github/wo
 <sub>
 Proyecto educativo independiente, sin relación con Apple Inc. ni patrocinado por ella. Apple, el logotipo de Apple, Mac, MacBook, iPad, iPhone, Apple Watch, Apple Vision Pro, AirPods, Apple TV y App Store son marcas de Apple Inc., registradas en EE. UU. y otros países. Las imágenes, los vídeos y los textos de los productos pertenecen a sus dueños.
 <br><br>
-Copyright © 2026 eyversgo. El código se publica con la <a href="LICENSE">licencia MIT</a>.
+Copyright © 2026 eyversn. El código se publica con la <a href="LICENSE">licencia MIT</a>.
 </sub>
